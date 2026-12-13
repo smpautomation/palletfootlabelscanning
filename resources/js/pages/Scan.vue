@@ -1,9 +1,9 @@
 <script setup>
 import { router, useForm, usePage } from '@inertiajs/vue3';
 import { computed, onBeforeUnmount, ref, watch } from 'vue';
-import AppLayout from '../Layouts/AppLayout.vue';
-import MismatchModal from '../Components/MismatchModal.vue';
-import ScanInput from '../Components/ScanInput.vue';
+import AppLayout from '../layouts/AppLayout.vue';
+import MismatchModal from '../components/MismatchModal.vue';
+import ScanInput from '../components/ScanInput.vue';
 import { play } from '../lib/sound';
 
 const props = defineProps({ batch: Object, fgModels: Array, stepNames: Array, minGapMs: Number });

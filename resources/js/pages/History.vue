@@ -1,7 +1,7 @@
 <script setup>
 import { Link, router } from '@inertiajs/vue3';
 import { computed, reactive } from 'vue';
-import AppLayout from '../Layouts/AppLayout.vue';
+import AppLayout from '../layouts/AppLayout.vue';
 
 const props = defineProps({ records: Object, filters: Object });
 const empty = { from: '', to: '', result: '', invoice: '', fg: '', person: '' };

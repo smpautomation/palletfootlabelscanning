@@ -11,11 +11,6 @@ export default defineConfig({
         laravel({
             input: ['resources/css/app.css', 'resources/js/app.ts'],
             refresh: true,
-            fonts: [
-                bunny('Instrument Sans', {
-                    weights: [400, 500, 600],
-                }),
-            ],
         }),
         inertia(),
         tailwindcss(),
@@ -40,11 +35,6 @@ export default defineConfig({
                 '**/.junie/**',
                 '**/vendor/**',
             ],
-        },
-        host: '0.0.0.0',
-        cors: true,
-        hmr: {
-            host: '172.17.2.49',
         },
     },
     lint: {

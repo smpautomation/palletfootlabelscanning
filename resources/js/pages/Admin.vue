@@ -1,7 +1,7 @@
 <script setup>
 import { router, useForm } from '@inertiajs/vue3';
 import { ref } from 'vue';
-import AppLayout from '../Layouts/AppLayout.vue';
+import AppLayout from '../layouts/AppLayout.vue';
 
 defineProps({ fgModels: Array, people: Array, openBatches: Array });
 
